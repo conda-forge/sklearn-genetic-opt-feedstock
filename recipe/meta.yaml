@@ -1,5 +1,5 @@
 {% set name = "sklearn-genetic-opt" %}
-{% set version = "0.17.0" %}
+{% set version = "0.18.0" %}
 {% set python_min = "3.12" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 99600554e33b7b274896f919ff8aeb4b46961dd96ed27c4dad14f7eda2fe8513
+  sha256: c241bd48d8fad7edffc3d1b37103298b8360b8b9d0699012c4a9b4927ba6f4c3
 
 build:
   noarch: python
